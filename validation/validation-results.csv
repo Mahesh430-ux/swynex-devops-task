@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input,Accept valid 24-record CSV,Validation successful with 24 records,PASS,evidence/T01-normal.log
+T02,Missing or empty input,Reject empty CSV,Input file is empty and exit code 1,PASS,evidence/T02-empty.log
+T03,Constraint violation,Reject duration value 0,Validation failed because duration must be positive,PASS,evidence/T03-constraint.log
